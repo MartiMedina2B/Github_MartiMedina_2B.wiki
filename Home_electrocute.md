@@ -1,5 +1,5 @@
 # Electrocute wiki
-## path : Domination ![alt text](https://vignette.wikia.nocookie.net/leagueoflegends/images/1/1e/Domination_icon.png/revision/latest/scale-to-width-down/20?cb=20170926031123"Domination")
+### path : Domination ![alt text](https://vignette.wikia.nocookie.net/leagueoflegends/images/1/1e/Domination_icon.png/revision/latest/scale-to-width-down/20?cb=20170926031123"Domination")
 ![alt text](https://vignette.wikia.nocookie.net/leagueoflegends/images/0/0a/Electrocute_rune.png/revision/latest?cb=20171126182032 "Electrocute")
 
 ### Description
